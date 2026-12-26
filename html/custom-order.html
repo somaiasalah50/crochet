@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صممي طلبك | Rawnaq</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <header class="navbar">
+    <div class="logo">
+     <a href="index.html" class="logo">
+        <img src="../images/rawnaq-logo.webp" alt="Rawnaq Logo">
+    </a>
+    </div>
+      <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="products.html">منتجاتنا</a>
+    <a href="about.html">قصتنا</a>
+    <a href="contact.html">تواصل معنا</a>
+</nav>
+    </header>
+
+    <a href="customize.html" class="back-button">رجوع ←</a>
+
+    <main class="custom-order-section">
+
+        <h1>صممي قطعتك بنفسك</h1>
+        <p>اختاري التفاصيل اللي تناسب ذوقك، وخلي قطعتك مميزة.</p>
+
+        <div class="custom-order-container">
+
+            <div class="custom-order-preview">
+                <div id="productDrawing" class="custom-order-drawing">
+                    <!-- رسمة المنتج هتظهر هنا -->
+                </div>
+
+                <h2 id="productName">المنتج</h2>
+            </div>
+
+            <div class="custom-order-options">
+    <div class="custom-option">
+        <h3>اختاري اللون</h3>
+        <div class="color-options" id="colorOptions"></div>
+        <p>
+            اللون المختار:
+            <span id="selectedColor">لم يتم الاختيار</span>
+        </p>
+    </div>
+    <div class="material-info">
+        <h3>اختاري الخامة</h3>
+        <div id="materialOptions"></div>
+        <div class="price-box">
+    <p>سعر القطعة: <span id="unitPrice">اختاري الخامة أولاً</span></p>
+    <p>الإجمالي: <strong id="totalPrice">-</strong></p>
+</div>
+    </div>
+    <div class="custom-option">
+        <h3>الكمية</h3>
+        <input type="number" id="quantity" min="1" value="1">
+    </div>
+    <div class="custom-option">
+        <h3>ملاحظات إضافية</h3>
+        <textarea id="customerNotes"
+            placeholder="اكتب أي تفاصيل أو تعديلات إضافية..."></textarea>
+    </div>
+                <button type="button" id="addToOrder">تأكيد التصميم</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/custom-order.js"></script>
+ <footer class="site-footer">
+    <div class="footer-content">
+
+        <div class="footer-links">
+             <h3>اكتشف الموقع</h3>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">منتجاتنا</a>
+            <a href="about.html">قصتنا</a>
+            <a href="contact.html">تواصل معنا</a>
+        </div>
+
+        <div class="footer-social">
+           <h3>تواصلوا معنا</h3>
+            <a href="https://www.instagram.com/rawnaq_handmadee/"
+               target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@rawnaq_handmade"
+               target="_blank">TikTok</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Rawnaq. All Rights Reserved.</p>
+        <p>علشانك وبس ♡</p>
+    </div>
+</footer>
+
+</body>
+</html>

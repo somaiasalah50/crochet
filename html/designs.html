@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رونق |اختاري تصميم</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <header class="navbar">
+    <div class="logo">
+     <a href="index.html" class="logo">
+        <img src="../images/rawnaq-logo.webp" alt="Rawnaq Logo">
+    </a>
+    </div>
+            <a href="index.html" class="logo"></a>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">منتجاتنا</a></li>
+                <li><a href="contact.html">تواصلي معنا</a></li>
+                <li><a href="about.html">قصتنا</a> </li>
+            </ul>
+        </nav>
+    </header>
+    <button class="back-button" onclick="history.back()">
+        <span>←</span>
+        رجوع
+    </button>
+<section class="designs-page">
+    <div class="designs-heading">
+        <h2>تصميمات</h2>
+        <p>كل غرزة بتحكي حكاية</p>
+    </div>
+    
+<div class="design-filters">
+    <input
+        type="text"
+        id="designSearch"
+        placeholder="ابحثي باسم التصميم أو الخامة..."
+    >
+   <select id="materialFilter">
+    <option value="all">كل الخامات</option>
+    <option value="كليم">كليم</option>
+    <option value="مكرمية قطن">مكرمية قطن</option>
+    <option value="صوف">صوف</option>
+    <option value="سلسلة">سلسلة</option>
+</select>
+    <select id="categoryFilter">
+        <option value="all">كل المنتجات</option>
+        <option value="شنط">شنط</option>
+        <option value="ملابس">ملابس</option>
+        <option value="منظمات">منظمات</option>
+        <option value="إكسسوارات">إكسسوارات</option>
+    </select>
+    <button type="button" onclick="filterDesigns(true)">
+        عرض التصميمات
+    </button>
+</div>
+<p id="noResultsMessage" class="no-results" style="display: none;">
+    طلبك غير متوفر حاليًا، جربي اختيار تاني ❤️
+</p>
+<!-- ================= الشنط ================= -->
+<section class="rawnaq-category" id="bags">
+    <div class="rawnaq-category-title">
+        <h2>الشنط</h2>
+        <p>شنط كروشيه مصنوعة بحب.</p>
+    </div>
+    <div class="rawnaq-gallery">
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/الصغيرة كليم.jpg" alt="شنطة كليم صغيرة">
+    <h3>شنطة كليم صغيرة</h3>
+</article>
+
+<article class="rawnaq-card" data-material="مكرمية قطن">
+    <img src="../images/desgins/شنطة مربعات.jpg" alt="شنطة مربعات">
+    <h3>شنطة مكرمية قطن</h3>
+</article>
+
+<article class="rawnaq-card" data-material="مكرمية قطن">
+    <img src="../images/desgins/شنطة مكرمية قطن.jpg" alt="شنطة مكرمية">
+    <h3>شنطة مكرمية قطن</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/صغيرة كلييم.jpg" alt="شنطة كليم">
+    <h3>شنطة كليم صغيرة</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/كبيرة كليم.jpg" alt="شنطة كبيرة">
+    <h3>شنطة كليم كبيرة</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/كلاتش كليم.jpg" alt="كلاتش">
+    <h3>كلاتش كليم</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/كليم بسلسلة.jpg" alt="شنطة بسلسلة">
+    <h3>شنطة كليم بسلسلة</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/كليم صغيرة.jpg" alt="شنطة كليم صغيرة">
+    <h3>شنطة كليم صغيرة</h3>
+</article>
+
+<article class="rawnaq-card" data-material="مكرمية قطن">
+    <img src="../images/desgins/مكرمية قطن شنطة.jpg" alt="شنطة مكرمية قطن">
+    <h3>شنطة مكرمية قطن</h3>
+</article>
+    </div>
+</section>
+<!-- ================= الملابس ================= -->
+<section class="rawnaq-category" id="clothes">
+    <div class="rawnaq-category-title">
+        <h2>الملابس</h2>
+        <p>تصميمات كروشيه مميزة.</p>
+    </div>
+
+    <div class="rawnaq-gallery">
+
+       
+<article class="rawnaq-card" data-material="">
+    <img src="../images/desgins/كات هدوم.jpg" alt="ملابس كروشيه">
+    <h3>كارديجان جراني</h3>
+</article>
+
+<article class="rawnaq-card" data-material="صوف">
+    <img src="../images/desgins/لبس مربعات.jpg" alt="كارديجان">
+    <h3>كارديجان جراني</h3>
+</article>
+
+<article class="rawnaq-card" data-material="صوف">
+    <img src="../images/desgins/مربعات هدوم.jpg" alt="ملابس مربعات">
+    <h3>كارديجان جراني</h3>
+</article>
+
+<article class="rawnaq-card" data-material="صوف">
+    <img src="../images/desgins/مربعات هدووم.jpg" alt="ملابس مربعات">
+    <h3>كارديجان جراني</h3>
+</article>
+
+<article class="rawnaq-card" data-material="صوف">
+    <img src="../images/desgins/ملابس مربعات.jpg" alt="ملابس كروشيه">
+    <h3>كارديجان جراني</h3>
+</article>
+    </div>
+</section>
+<!-- ================= المنظمات ================= -->
+<section class="rawnaq-category" id="organizers">
+    <div class="rawnaq-category-title">
+        <h2>المنظمات</h2>
+        <p>ترتيب عملي بلمسة كروشيه.</p>
+    </div>
+
+    <div class="rawnaq-gallery">
+       
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/اوجنايزر.jpg" alt="منظم">
+    <h3>منظم</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/منظمات.jpg" alt="منظمات">
+    <h3>منظم مستطيل</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/راوندد.jpg" alt="منتج كروشيه">
+    <h3>منظم مدور</h3>
+</article>
+    </div>
+</section>
+<!-- ================= الإكسسوارات ================= -->
+<section class="rawnaq-category" id="accessories">
+    <div class="rawnaq-category-title">
+        <h2>الإكسسوارات</h2>
+        <p>تفاصيل صغيرة مصنوعة يدويًا.</p>
+    </div>
+
+    <div class="rawnaq-gallery">
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/سماعات.jpg" alt="جرابات سماعات">
+    <h3>جرابات سماعات</h3>
+</article>
+
+<article class="rawnaq-card" data-material="كليم">
+    <img src="../images/desgins/لابتوب سلييف.jpg" alt="جراب لابتوب">
+    <h3>جراب لابتوب</h3>
+</article>
+    </div>
+</section>
+    </div>
+</section>
+</section>
+<script src="../js/script.js"></script>
+ 
+
+<footer class="site-footer">
+    <div class="footer-content">
+
+        <div class="footer-links">
+             <h3>اكتشف الموقع</h3>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">منتجاتنا</a>
+            <a href="about.html">قصتنا</a>
+            <a href="contact.html">تواصل معنا</a>
+        </div>
+
+        <div class="footer-social">
+        <h3>تواصلوا معنا</h3>
+            <a href="https://www.instagram.com/rawnaq_handmadee/"
+               target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@rawnaq_handmade"
+               target="_blank">TikTok</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Rawnaq. All Rights Reserved.</p>
+        <p>علشانك وبس ♡</p>
+    </div>
+</footer>
+
+</body>
+</html>

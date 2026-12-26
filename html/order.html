@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>اطلبي منتجك | رونق</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+    <header class="navbar">
+    <div class="logo">
+     <a href="index.html" class="logo">
+        <img src="../images/rawnaq-logo.webp" alt="Rawnaq Logo">
+    </a>
+    </div>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">منتجاتنا</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="about.html">قصتنا</a>
+        </nav>
+
+    </header>
+
+    <main class="order-page">
+
+        <div class="order-heading">
+            <span>PLACE YOUR ORDER</span>
+            <h2>اطلبي قطعتك من رونق</h2>
+            <p>املئي البيانات دي وهنكون معاكي لتأكيد الطلب.</p>
+        </div>       
+<form action="php/submit-order.php" method="POST" class="order-form">
+
+    <label for="customerName">الاسم بالكامل</label>
+    <input type="text" id="customerName"
+           name="customerName" required>
+
+    <label for="phone">رقم الموبايل</label>
+    <input type="tel" id="phone"
+           name="phone" required>
+
+    <label for="product">اختاري المنتج</label>
+    <select id="product" name="product" required>
+        <option value="">اختاري المنتج</option>
+        <option value="شنطة 1">شنطة 1</option>
+        <option value="شنطة 2">شنطة 2</option>
+        <option value="شنطة 3">شنطة 3</option>
+    </select>
+
+    <label for="quantity">الكمية</label>
+    <input type="number" id="quantity"
+           name="quantity" min="1" value="1" required>
+
+    <label for="address">العنوان بالتفصيل</label>
+    <textarea id="address" name="address"
+              rows="4" required></textarea>
+
+    <label for="notes">ملاحظات إضافية</label>
+    <textarea id="notes" name="notes"
+              rows="3"></textarea>
+
+    <button type="submit">إرسال الطلب</button>
+
+</form>
+
+    </main>
+
+   <footer class="site-footer">
+    <div class="footer-content">
+
+        <div class="footer-links">
+             <h3>اكتشف الموقع</h3>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">منتجاتنا</a>
+            <a href="about.html">قصتنا</a>
+            <a href="contact.html">تواصل معنا</a>
+        </div>
+
+        <div class="footer-social">
+           <h3>تواصلوا معنا</h3>
+            <a href="https://www.instagram.com/rawnaq_handmadee/"
+               target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@rawnaq_handmade"
+               target="_blank">TikTok</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Rawnaq. All Rights Reserved.</p>
+        <p>علشانك وبس ♡</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
